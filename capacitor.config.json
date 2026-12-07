@@ -1,0 +1,8 @@
+{
+  "appId": "com.ghanja.dashboard",
+  "appName": "الغنجة",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
